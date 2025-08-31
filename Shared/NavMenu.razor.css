@@ -1,0 +1,17 @@
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    color: white !important;
+}
+
+.logo .navbar-brand {
+    color: white !important;
+    font-size: 25px;
+}
+
+.collapse ul li{
+    font-size: 25px !important;
+    font-weight: 600;
+    color: white !important;
+}

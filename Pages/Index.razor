@@ -1,0 +1,25 @@
+﻿@page "/"
+
+<div class="container">
+    <div class="d-lg-flex flex-column align-items-center">
+        <div class="img">
+            <img src="@imgCar" alt="car" class="img-fluid" />
+        </div>
+
+        <div class="d-flex align-items-center">
+            <button class="btn btn-danger" @onclick='() => ChangeColor("red")'>Red</button>
+            <button class="btn btn-dark" @onclick='() => ChangeColor("black")'>Black</button>
+            <button class="btn btn-secondary" @onclick='() => ChangeColor("silver")'>Silver</button>
+            <button class="btn btn-light" @onclick='() => ChangeColor("steel")'>Steel</button>
+        </div>
+    </div>
+</div>
+
+@code {
+    private string imgCar = "./products/red-car.jpg";
+
+    private void ChangeColor(string color)
+    {
+        imgCar = $"./products/{color}-car.jpg";
+    }
+}

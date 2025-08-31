@@ -1,0 +1,40 @@
+/* _content/ChangeColorCar/Pages/Index.razor.rz.scp.css */
+.img[b-46fw0lnumy]{
+    width: 60% !important;
+    height: 60% !important;
+}
+button[b-46fw0lnumy] {
+    margin: 10px;
+    width: 100px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.btn:nth-of-type(2)[b-46fw0lnumy]{
+    background-color: black !important;
+    color: white !important;
+}
+
+.btn:nth-of-type(4)[b-46fw0lnumy]{
+    background-color: #373A3D !important;
+    color: white !important;
+}
+/* _content/ChangeColorCar/Shared/NavMenu.razor.rz.scp.css */
+.logo[b-a6d7nk3pgz] {
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    color: white !important;
+}
+
+.logo .navbar-brand[b-a6d7nk3pgz] {
+    color: white !important;
+    font-size: 25px;
+}
+
+.collapse ul li[b-a6d7nk3pgz]{
+    font-size: 25px !important;
+    font-weight: 600;
+    color: white !important;
+}
